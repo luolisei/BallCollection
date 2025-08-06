@@ -30,15 +30,17 @@ public class GameManager : MonoBehaviour
         SpawnBalls();
         UpdateScoreText();
     }
+    private float xSpawnLimit = 23f;  // 比25稍小，留出边界
+    private float zSpawnLimit = 18f;  // 比20稍小
 
     void SpawnBalls()
     {
         for (int i = 0; i < ballCount; i++)
         {
             Vector3 spawnPosition = new Vector3(
-                Random.Range(-spawnArea, spawnArea),
+                Random.Range(-xSpawnLimit, xSpawnLimit),
                 0.5f,
-                Random.Range(-spawnArea, spawnArea)
+                Random.Range(-zSpawnLimit, zSpawnLimit)
             );
             Instantiate(ballPrefab, spawnPosition, Quaternion.identity);
         }
@@ -54,13 +56,12 @@ public class GameManager : MonoBehaviour
     void SpawnNewBall()
     {
         Vector3 spawnPosition = new Vector3(
-            Random.Range(-spawnArea, spawnArea),
+            Random.Range(-xSpawnLimit, xSpawnLimit),
             0.5f,
-            Random.Range(-spawnArea, spawnArea)
+            Random.Range(-zSpawnLimit, zSpawnLimit)
         );
         Instantiate(ballPrefab, spawnPosition, Quaternion.identity);
     }
-
     void UpdateScoreText()
     {
             if (scoreText != null)
