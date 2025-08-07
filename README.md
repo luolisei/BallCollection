@@ -1,1 +1,2 @@
-通过unity完成的极其简易的小球收集游戏。
+An extremely simple ball collection game made by Unity, control the movement through W, A, S, D, and the balls will be automatically generated.
+Game rules: One point is added when the cyan ball touches, and one point is deducted when the red ball is touched, and the game ends after reaching 10 points.
