@@ -1,9 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-public class GameManager : MonoBehaviour
+public class MyGameManager : MonoBehaviour
 {
-    public static GameManager instance;
+    public static MyGameManager instance;
     public GameObject ballPrefab;
     public int ballCount = 5;
     public float spawnArea = 20f;
@@ -70,7 +70,7 @@ public class GameManager : MonoBehaviour
             }
             else
             {
-                Debug.LogError("ScoreText reference is missing in GameManager!");
+                Debug.LogError("ScoreText reference is missing in MyGameManager!");
             }
         }
 }

@@ -6,14 +6,14 @@ public class Collectible : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            if (GameManager.instance != null)
+            if (MyGameManager.instance != null)
             {
-                GameManager.instance.CollectBall();
+                MyGameManager.instance.CollectBall();
                 Destroy(gameObject);
             }
             else
             {
-                Debug.LogError("GameManager instance is missing!");
+                Debug.LogError("MyGameManager instance is missing!");
             }
         }
     }
